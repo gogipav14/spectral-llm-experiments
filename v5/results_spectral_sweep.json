@@ -1,0 +1,32 @@
+{
+  "model": "all-mpnet-base-v2",
+  "dimension": 512,
+  "spectral_results": [
+    {
+      "Transform": "WHT",
+      "Truth Gini": "0.4159",
+      "False Gini": "0.4107",
+      "Delta (%)": "+1.28",
+      "Status": "\u274c NO SIGNAL"
+    },
+    {
+      "Transform": "DCT",
+      "Truth Gini": "0.4158",
+      "False Gini": "0.4176",
+      "Delta (%)": "-0.43",
+      "Status": "\u274c NO SIGNAL"
+    },
+    {
+      "Transform": "DFT",
+      "Truth Gini": "0.2885",
+      "False Gini": "0.2927",
+      "Delta (%)": "-1.44",
+      "Status": "\u274c NO SIGNAL"
+    }
+  ],
+  "relational_cohesion_truth": 0.48610547184944153,
+  "relational_cohesion_false": 0.46703803539276123,
+  "relational_delta_pct": 4.082630157470703,
+  "cluster_separation": 0.9095584750175476,
+  "verdict": "MARGINAL"
+}

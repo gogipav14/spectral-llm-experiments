@@ -1,0 +1,70 @@
+{
+  "analyses": [
+    {
+      "mother_id": 0,
+      "name": "M\u2081:Logic",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.0255584716796875,
+      "avg_sparsity_gini": 0.589508144184947,
+      "avg_energy_concentration": 0.43249843129888177,
+      "avg_significant_coeffs": 997.828125,
+      "profile": "MIXED (boundary)"
+    },
+    {
+      "mother_id": 1,
+      "name": "M\u2082:Epistemic",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.0424652099609375,
+      "avg_sparsity_gini": 0.5794795714318752,
+      "avg_energy_concentration": 0.4459930029697716,
+      "avg_significant_coeffs": 980.515625,
+      "profile": "MIXED (boundary)"
+    },
+    {
+      "mother_id": 2,
+      "name": "M\u2083:Temporal",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.0263671875,
+      "avg_sparsity_gini": 0.5868882015347481,
+      "avg_energy_concentration": 0.43445568811148405,
+      "avg_significant_coeffs": 997.0,
+      "profile": "MIXED (boundary)"
+    },
+    {
+      "mother_id": 3,
+      "name": "M\u2084:Causal",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.026641845703125,
+      "avg_sparsity_gini": 0.5862504858523607,
+      "avg_energy_concentration": 0.4345118375495076,
+      "avg_significant_coeffs": 996.71875,
+      "profile": "MIXED (boundary)"
+    },
+    {
+      "mother_id": 4,
+      "name": "M\u2085:Domain",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.0258331298828125,
+      "avg_sparsity_gini": 0.589263316243887,
+      "avg_energy_concentration": 0.43292645271867514,
+      "avg_significant_coeffs": 997.546875,
+      "profile": "MIXED (boundary)"
+    },
+    {
+      "mother_id": 5,
+      "name": "M\u2086:Ethics",
+      "n_eigenvectors": 64,
+      "avg_sparsity_l0": 0.02655029296875,
+      "avg_sparsity_gini": 0.5867552775889635,
+      "avg_energy_concentration": 0.4376655351370573,
+      "avg_significant_coeffs": 996.8125,
+      "profile": "MIXED (boundary)"
+    }
+  ],
+  "scores": {
+    "option1": 1,
+    "option2": 0,
+    "option3": 0
+  },
+  "timestamp": "2025-12-12T17:49:46"
+}
